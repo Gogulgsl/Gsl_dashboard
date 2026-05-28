@@ -1,0 +1,122 @@
+.page {
+  max-width: 1100px;
+}
+
+.yearSelector {
+  margin-bottom: 1.5rem;
+}
+
+.heading {
+  font-size: 1.5rem;
+  font-weight: 700;
+  font-style: normal;
+  color: var(--ink);
+  margin-bottom: 0.25rem;
+}
+
+.subtitle {
+  font-size: 0.875rem;
+  font-weight: 400;
+  font-style: normal;
+  color: var(--muted);
+  margin-bottom: 1.5rem;
+}
+
+.coverageBar {
+  margin-bottom: 2rem;
+  max-width: 500px;
+}
+
+.categoryGroup {
+  margin-bottom: 2rem;
+}
+
+.categoryHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 0.75rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 2px solid var(--azure-blue);
+}
+
+.categoryName {
+  font-size: 1.0625rem;
+  font-weight: 700;
+  font-style: normal;
+  color: var(--azure-blue);
+}
+
+.categoryStat {
+  font-size: 0.8125rem;
+  font-weight: 500;
+  font-style: normal;
+  color: var(--muted);
+}
+
+.itemRow {
+  display: grid;
+  grid-template-columns: 1fr 120px 100px 120px 100px;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.625rem 0.75rem;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.04);
+}
+
+.itemRow:nth-child(even) {
+  background: rgba(195, 248, 255, 0.1);
+}
+
+.docName {
+  font-size: 0.875rem;
+  font-weight: 500;
+  font-style: normal;
+  color: var(--ink);
+}
+
+.docMeta {
+  font-size: 0.8125rem;
+  font-style: normal;
+  color: var(--muted);
+}
+
+.linkBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  padding: 0.25rem 0.625rem;
+  background: var(--azure-blue);
+  color: var(--surface);
+  border: none;
+  border-radius: 4px;
+  font-size: 0.75rem;
+  font-weight: 500;
+  font-style: normal;
+  text-decoration: none;
+  transition: background 0.15s ease;
+}
+
+.linkBtn:hover {
+  background: #0a42b5;
+  text-decoration: none;
+}
+
+.noLink {
+  font-size: 0.75rem;
+  font-style: normal;
+  color: var(--muted);
+}
+
+.loading {
+  font-size: 0.9rem;
+  font-style: normal;
+  color: var(--muted);
+  padding: 2rem;
+}
+
+@media (max-width: 768px) {
+  .itemRow {
+    grid-template-columns: 1fr;
+    gap: 0.375rem;
+  }
+}

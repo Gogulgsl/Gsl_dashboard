@@ -1,0 +1,78 @@
+.page {
+  max-width: 1100px;
+}
+
+.yearSelector {
+  margin-bottom: 1.5rem;
+}
+
+.heading {
+  font-size: 1.5rem;
+  font-weight: 700;
+  font-style: normal;
+  color: var(--ink);
+  margin-bottom: 0.25rem;
+}
+
+.subtitle {
+  font-size: 0.875rem;
+  font-weight: 400;
+  font-style: normal;
+  color: var(--muted);
+  margin-bottom: 1.5rem;
+}
+
+.statsGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.bottomRow {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.note {
+  background: var(--surface);
+  border-left: 4px solid var(--orange-peel);
+  border-radius: 0 8px 8px 0;
+  padding: 1rem 1.25rem;
+  font-size: 0.8125rem;
+  font-style: normal;
+  color: var(--muted);
+  line-height: 1.6;
+}
+
+.noteLabel {
+  font-weight: 700;
+  font-style: normal;
+  color: var(--orange-peel);
+  margin-right: 0.5rem;
+}
+
+.loading {
+  font-size: 0.9rem;
+  font-style: normal;
+  color: var(--muted);
+  padding: 2rem;
+}
+
+@media (max-width: 900px) {
+  .statsGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .statsGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .bottomRow {
+    grid-template-columns: 1fr;
+  }
+}

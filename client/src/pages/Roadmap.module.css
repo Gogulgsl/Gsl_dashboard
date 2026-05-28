@@ -1,0 +1,154 @@
+.page {
+  max-width: 1100px;
+}
+
+.heading {
+  font-size: 1.5rem;
+  font-weight: 700;
+  font-style: normal;
+  color: var(--ink);
+  margin-bottom: 0.25rem;
+}
+
+.subtitle {
+  font-size: 0.875rem;
+  font-weight: 400;
+  font-style: normal;
+  color: var(--muted);
+  margin-bottom: 2rem;
+}
+
+.timeline {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+  position: relative;
+}
+
+.timeline::before {
+  content: '';
+  position: absolute;
+  top: 44px;
+  left: 10%;
+  right: 10%;
+  height: 3px;
+  background: var(--azure-blue);
+  z-index: 0;
+}
+
+.yearColumn {
+  position: relative;
+  z-index: 1;
+}
+
+.yearDot {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: var(--azure-blue);
+  margin: 0 auto 1rem;
+  border: 3px solid var(--light-sky);
+  box-shadow: 0 0 0 2px var(--azure-blue);
+}
+
+.yearDotActive {
+  background: var(--turquoise-sea);
+  box-shadow: 0 0 0 2px var(--turquoise-sea);
+}
+
+.yearCard {
+  background: var(--surface);
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06);
+  min-height: 240px;
+}
+
+.yearCardActive {
+  border: 2px solid var(--turquoise-sea);
+}
+
+.yearLabel {
+  font-size: 1.125rem;
+  font-weight: 700;
+  font-style: normal;
+  color: var(--azure-blue);
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+.yearBadge {
+  display: inline-block;
+  padding: 0.125rem 0.5rem;
+  border-radius: 100px;
+  font-size: 0.6875rem;
+  font-weight: 600;
+  font-style: normal;
+  margin-left: 0.5rem;
+}
+
+.badgeCurrent {
+  background: rgba(0, 216, 185, 0.15);
+  color: #059a7f;
+}
+
+.badgeBaseline {
+  background: rgba(91, 100, 114, 0.12);
+  color: var(--muted);
+}
+
+.badgePartial {
+  background: rgba(255, 173, 64, 0.15);
+  color: #b57600;
+}
+
+.featureList {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.featureItem {
+  padding: 0.5rem 0;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.04);
+  font-size: 0.8125rem;
+  font-style: normal;
+  color: var(--ink);
+  display: flex;
+  align-items: flex-start;
+  gap: 0.5rem;
+}
+
+.featureItem:last-child {
+  border-bottom: none;
+}
+
+.featureIcon {
+  flex-shrink: 0;
+  font-style: normal;
+  font-size: 0.75rem;
+  margin-top: 0.125rem;
+}
+
+.iconOk {
+  color: var(--ok);
+}
+
+.iconGap {
+  color: var(--gap);
+}
+
+.iconPending {
+  color: var(--orange-peel);
+}
+
+@media (max-width: 768px) {
+  .timeline {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+
+  .timeline::before {
+    display: none;
+  }
+}
